@@ -48,5 +48,3 @@ Please follow the existing code style and conventions used in the project. If yo
 ## Reporting Issues
 
 If you encounter any issues or have feature requests, please [open an issue](https://github.com/shankypedia/mod-mail-bot/issues) on GitHub.
-
-Thank you for contributing to Mod Mail Bot! 🚀
