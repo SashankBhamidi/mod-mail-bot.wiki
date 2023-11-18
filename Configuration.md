@@ -61,4 +61,4 @@ anonymous_staff = true
 
 Make sure to save the `config.ini` file with your actual configuration values before running the bot.
 
-For additional information on each configuration option, refer to the [complete configuration details](./Configuration).
+For additional information on each configuration option, refer to the [complete configuration details](./Configuration-Guide).
