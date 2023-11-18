@@ -1,118 +1,42 @@
 # Mod Mail Bot
 
-Welcome to the Mod Mail Bot project! This bot is designed to facilitate efficient communication between moderators and users via direct messages.
+Welcome to the Mod Mail Bot Wiki! This wiki serves as a comprehensive guide for setting up, configuring, and using the Mod Mail Bot.
 
 ## Table of Contents
 
-1. [Introduction](#introduction)
-2. [Features](#features)
-3. [Getting Started](#getting-started)
-    - [Prerequisites](#prerequisites)
-    - [Installation](#installation)
-4. [Configuration](#configuration)
-    - [config.ini](#configini)
-    - [schema.sql](#schemasql)
-5. [Usage](#usage)
-    - [Commands](#commands)
-    - [Ignoring Users](#ignoring-users)
-6. [Contributing](#contributing)
-7. [License](#license)
-8. [Acknowledgments](#acknowledgments)
+- [About Mod Mail Bot](#about-mod-mail-bot)
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
 
-## Introduction
+## About Mod Mail Bot
 
-The Mod Mail Bot is a Discord bot that simplifies the communication process between moderators and users. It provides a clean interface for handling messages, ignoring users, and managing attachments.
+Mod Mail Bot is a Discord bot designed to facilitate private communication between users and server moderators. It allows users to send messages to moderators without directly messaging them, promoting a streamlined and organized moderation process.
 
-## Features
+## Installation
 
-- Direct message communication
-- Anti-spam measures
-- User ignoring functionality
-- Anonymous staff messaging
-- Efficient handling of attachments
-
-## Getting Started
-
-### Prerequisites
-
-Before you begin, ensure you have the following:
-
-- Python (version specified in `requirements.txt`)
-- Discord API Token
-- SQLite database
-
-### Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/shankypedia/mod-mail-bot.git
-   ```
-
-2. Install dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Configure the bot (refer to [Configuration](#configuration)).
+For detailed installation instructions, refer to the [Installation Guide](https://github.com/shankypedia/mod-mail-bot/wiki/Installation).
 
 ## Configuration
 
-### config.ini
-
-The `config.ini` file contains essential configurations for the bot. Modify it with your Discord API token, channel IDs, and other settings.
-
-Example `config.ini`:
-
-```ini
-[Main]
-token = YOUR_DISCORD_TOKEN
-playing = Playing a game
-channel_id = 123456789
-
-[AntiSpam]
-messages = 5
-seconds = 10
-```
-
-### schema.sql
-
-The `schema.sql` file sets up the SQLite database. Run this script to initialize the database with the required tables.
-
-Example `schema.sql`:
-
-```sql
--- Your schema.sql content here
-```
+Learn how to configure and customize Mod Mail Bot to suit your server's needs. Check out the [Configuration Guide](https://github.com/shankypedia/mod-mail-bot/wiki/Configuration).
 
 ## Usage
 
-### Commands
-
-- `!ignore` or `!qignore`: Ignore a user.
-- `!unignore`: Unignore a user.
-- `!fixgame`: Reset the bot's game presence.
-
-### Ignoring Users
-
-To ignore a user, use the `!ignore` command followed by the user's ID. For example:
-
-```bash
-!ignore 123456789 Reason for ignoring
-```
+Discover how to use Mod Mail Bot in your server. Read the [Usage Guide](https://github.com/shankypedia/mod-mail-bot/wiki/Usage) for tips and best practices.
 
 ## Contributing
 
-Contributions are welcome! Please follow the guidelines in [CONTRIBUTING.md](CONTRIBUTING.md).
+Interested in contributing to Mod Mail Bot? Find out how you can contribute by reading the [Contributing Guide](https://github.com/shankypedia/mod-mail-bot/wiki/Contributing).
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- Thanks to the Discord.py library.
-- Inspiration from other open-source projects.
+Mod Mail Bot is licensed under the [MIT License](https://github.com/shankypedia/mod-mail-bot/wiki/License). Review the terms and conditions for using and contributing to the project.
 
 ---
+
+**Note:** This wiki is designed to help users and contributors navigate and understand Mod Mail Bot. If you encounter issues, have questions, or want to propose improvements, feel free to open an issue on the [GitHub Issues](https://github.com/shankypedia/mod-mail-bot/issues) page.
+
+Happy mod mailing!
