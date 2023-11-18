@@ -2,7 +2,7 @@
 * [Installation](./Installation)
 * [Configuration](./Configuration)
   * [config.ini](./Configuration#configuration-file-configini)
-  * [schema.sql](./Configuration#schemasql)
+  * [schema.sql](./Configuration#database-schema-schemasql)
 * [Usage](./Usage)
 * [Contributing](./Contributing)
 * [License](./License)
