@@ -1,0 +1,8 @@
+* [Home](./Home)
+* [Installation](./Installation)
+* [Configuration](./Configuration)
+  * [config.ini](./Configuration#configini)
+  * [schema.sql](./Configuration#schemasql)
+* [Usage](./Usage)
+* [Contributing](./Contributing)
+* [License](./License)
