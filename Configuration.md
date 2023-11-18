@@ -1,64 +1,70 @@
 # Configuration
 
-The mod mail bot requires a configuration file to set up various parameters. Follow the instructions below to configure your bot.
+Welcome to the Mod Mail Bot configuration guide! This guide will walk you through the necessary configurations to set up and customize your Mod Mail Bot.
 
-## Configuration File: `config.ini`
+## Table of Contents
 
-Create a file named `config.ini` in the root directory of the bot. Use the following template and replace the placeholders with your actual configuration values.
+- [Configuration File (`config.ini`)](#configuration-file-configini)
+- [Database Schema (`schema.sql`)](#database-schema-sql)
+- [Data File (`modmail_data.sqlite`)](#data-file-modmail_datasqlite)
+- [Environmental Variables](#environmental-variables)
+- [Setting up on Discord Developer Portal](#setting-up-on-discord-developer-portal)
+
+## Configuration File (`config.ini`)
+
+The `config.ini` file is the main configuration file for Mod Mail Bot. It contains various settings such as the bot token, command prefix, and more.
+
+Example `config.ini`:
 
 ```ini
 [Main]
 token = YOUR_DISCORD_BOT_TOKEN
-playing = Your Custom Playing Status
+playing = Playing a Game
 command_prefix = !
-
-[channel_id]
-channel_id = YOUR_MODMAIL_CHANNEL_ID
 
 [AntiSpam]
 messages = 5
 seconds = 10
-
-[Main]
-anonymous_staff = true
 ```
 
-### Configuration Options:
+Make sure to replace `YOUR_DISCORD_BOT_TOKEN` with the actual token obtained from the Discord Developer Portal.
 
-- **Main Section:**
-  - `token`: Your Discord bot token.
-  - `playing`: The custom playing status of the bot.
-  - `command_prefix`: The prefix used for bot commands.
+## Database Schema (`schema.sql`)
 
-- **channel_id Section:**
-  - `channel_id`: The ID of the mod mail channel.
+The `schema.sql` file defines the structure of the SQLite database used by Mod Mail Bot. This file is used during the initial setup to create the necessary tables.
 
-- **AntiSpam Section:**
-  - `messages`: Number of messages triggering anti-spam measures.
-  - `seconds`: Cooldown period in seconds.
+Example `schema.sql`:
 
-- **Main Section (again):**
-  - `anonymous_staff`: Set to `true` if you want staff messages to be anonymous.
-
-## Example Configuration
-
-```ini
-[Main]
-token = your_bot_token_here
-playing = Playing Mod Mail
-command_prefix = !
-
-[channel_id]
-channel_id = 123456789012345678
-
-[AntiSpam]
-messages = 5
-seconds = 10
-
-[Main]
-anonymous_staff = true
+```sql
+-- schema.sql
+CREATE TABLE ignored (
+    user_id INTEGER PRIMARY KEY,
+    quiet INTEGER,
+    reason TEXT
+);
 ```
 
-Make sure to save the `config.ini` file with your actual configuration values before running the bot.
+## Data File (`modmail_data.sqlite`)
 
-For additional information on each configuration option, refer to the [complete configuration details](./Configuration-Guide).
+The `modmail_data.sqlite` file is the SQLite database file where the bot stores data, including ignored users and other relevant information.
+
+## Environmental Variables
+
+Some configurations, such as the bot token, can be set as environmental variables. Refer to the bot's code for details on which variables are supported.
+
+## Setting up on Discord Developer Portal
+
+1. **Create a New Application:**
+   - Go to the [Discord Developer Portal](https://discord.com/developers/applications).
+   - Create a new application for your bot.
+
+2. **Get the Bot Token:**
+   - In the "Bot" tab, click on "Add Bot" to get the bot token.
+
+3. **OAuth2 Setup:**
+   - In the "OAuth2" tab, under "OAuth2 URL Generator," select the "bot" scope and the necessary permissions.
+   - Use the generated URL to invite the bot to your server.
+
+That's it! You've successfully configured Mod Mail Bot. If you encounter issues, refer to the [Troubleshooting](#troubleshooting) section or open an issue on the [GitHub Issues](https://github.com/shankypedia/mod-mail-bot/issues) page.
+
+Happy mod mailing!
