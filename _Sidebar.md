@@ -1,7 +1,7 @@
 * [Home](./Home)
 * [Installation](./Installation)
 * [Configuration](./Configuration)
-  * [config.ini](./Configuration#configini)
+  * [config.ini](./Configuration#configuration-file-configini)
   * [schema.sql](./Configuration#schemasql)
 * [Usage](./Usage)
 * [Contributing](./Contributing)
